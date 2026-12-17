@@ -13,6 +13,13 @@
   <a href="mailto:bodysale5678az@gmail.com">Email</a>
 </p>
 
+<p align="center">
+  <strong>Freelance profiles:</strong>
+  <a href="https://nafezly.com/u/MahmoudSalehDev">Nafezly</a> &nbsp; / &nbsp;
+  <a href="https://mostaql.com/u/MahmoudSalehDev">Mostaql</a> &nbsp; / &nbsp;
+  <a href="https://khamsat.com/user/bodysaleaztwyyn">Khamsat</a>
+</p>
+
 ## About
 
 I build backend systems with **C# and .NET**, with a focus on clear application structure, object-oriented design and database modelling.
