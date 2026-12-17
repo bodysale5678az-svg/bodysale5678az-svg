@@ -17,7 +17,9 @@
   <strong>Freelance profiles:</strong>
   <a href="https://nafezly.com/u/MahmoudSalehDev">Nafezly</a> &nbsp; / &nbsp;
   <a href="https://mostaql.com/u/MahmoudSalehDev">Mostaql</a> &nbsp; / &nbsp;
-  <a href="https://khamsat.com/user/bodysaleaztwyyn">Khamsat</a>
+  <a href="https://khamsat.com/user/bodysaleaztwyyn">Khamsat</a> &nbsp; / &nbsp;
+  <a href="https://kafiil.com/u/mahmoud_saleh_dev">Kafiil</a> &nbsp; / &nbsp;
+  <a href="https://nqrat.com/profile/mahmoud_saleh">Nqrat</a>
 </p>
 
 ## About
@@ -33,7 +35,7 @@ Alongside development, I lead the **NEC (Novera E-Club)** community and teach **
 <td width="50%" valign="top">
 <h3>01 / Clinic Management</h3>
 <p><strong>ASP.NET Core MVC · EF Core · SQL Server</strong></p>
-<p>An Arabic RTL clinic app with role-based access, working-hours validation and appointment conflict prevention.</p>
+<p>An Arabic RTL clinic app with role-based access, working-hours validation, appointment conflict prevention and 30 automated tests.</p>
 <p><a href="https://github.com/bodysale5678az-svg/hospital">View code →</a></p>
 </td>
 <td width="50%" valign="top">
