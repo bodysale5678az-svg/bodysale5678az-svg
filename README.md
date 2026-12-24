@@ -47,7 +47,7 @@ public sealed class MahmoudSaleh : Developer
 <h3>🏥 Clinic Management</h3>
 <p><img src="https://img.shields.io/badge/ASP.NET_Core_MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" /> <img src="https://img.shields.io/badge/EF_Core-0d1729?style=flat-square" alt="EF Core" /> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square" alt="SQL Server" /></p>
 <p>An Arabic RTL clinic app with role-based access, working-hours validation, appointment conflict prevention and 30 automated tests.</p>
-<p><a href="https://github.com/bodysale5678az-svg/hospital"><b>View code →</b></a></p>
+<p><a href="https://github.com/bodysale5678az-svg/ClinicApp"><b>View code →</b></a> · <a href="https://github.com/bodysale5678az-svg/edutrack">EduTrack (RTL)</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>📊 Sales Management</h3>
